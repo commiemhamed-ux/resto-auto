@@ -1,0 +1,6 @@
+credentials.json
+sessions.json
+tokens.py
+session_backups/
+chrome_profile_uc/
+__pycache__/
